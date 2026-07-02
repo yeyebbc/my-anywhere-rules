@@ -1,0 +1,17 @@
+# AdultRAPlus connection-layer Reject - Anywhere Routing RuleSet
+# Only exact host-wide domain reject URL rules were promoted here.
+
+name = AdultRAPlus Reject
+routing = 2
+2, ad.seeyouyima.com
+2, adui.tg.meitu.com
+2, btrace.qq.com
+2, conf-darwin.xycdn.com
+2, fc-video.cdn.bcebos.com
+2, hc-ssp.sm.cn
+2, mbank5.jsbchina.cn
+2, res1.hubcloud.com.cn
+2, sdk1xyajs.data.kuiniuca.com
+2, smarket.dian.so
+2, t-dsp.pinduoduo.com
+2, toblog.ctobsnssdk.com
